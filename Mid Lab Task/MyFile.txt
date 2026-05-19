@@ -1,0 +1,7 @@
+int main ( )
+{
+ int = x;
+ x = 10 ;
+ cout << " Hello " ;
+ return 0 ;
+}
